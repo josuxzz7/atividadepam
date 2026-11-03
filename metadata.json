@@ -1,0 +1,6 @@
+{
+  "name": "SAA ETEC - Sistema de Atendimento ao Aluno",
+  "description": "Sistema oficial de atendimento acadêmico e serviços ao estudante das ETECs - Centro Paula Souza. Emissão de documentos autenticados, requerimentos e agendamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

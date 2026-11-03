@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-etec-red: #B31917;
+  --color-etec-red-dark: #8A0E0D;
+  --color-etec-red-light: #C4161C;
+  --color-cps-blue: #0A2540;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+  
+  /* Print styling for certificates and declarations */
+  @media print {
+    body * {
+      visibility: hidden;
+    }
+    #printable-document, #printable-document * {
+      visibility: visible;
+    }
+    #printable-document {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      margin: 0;
+      padding: 20mm;
+      background: white !important;
+      color: black !important;
+    }
+  }
+}
